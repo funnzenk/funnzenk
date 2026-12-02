@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Chad Funnell
 
-<!--
-**funnzenk/funnzenk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud Computing student (Web Development — Full Stack with Java) at **Lansing Community College** and Vice President of the **CyberStars Ethical Hacking Club** at LCC. I build hands-on web interfaces, Python projects, and cloud/AI experiments with a focus on clear documentation and practical problem-solving.
 
-Here are some ideas to get you started:
+### Current Studies
+- **Web Development (HTML/CSS):** Responsive layouts, structured web forms, and UI wireframes (including *Isla Mujeres Up Close* and the *Old-Time Computer Museum* pledge form).
+- **Intro to Programming (Python):** Core programming logic, scripts, and data/project repositories.
+- **AI Foundations:** Exploring AI concepts, model workflows, and practical testing.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Next Semester Roadmap
+- **Cloud Foundations with AWS**
+- **Web Development for Business with JavaScript**
+- **Computer Support A+ Certification Prep**
+- **Software Testing**
+
+### Tools & Stack
+- **Web & Design:** HTML5, CSS3, JavaScript (upcoming), Figma, draw.io, Framebox
+- **Programming & Cloud:** Python, Java (Full-Stack Web track), AWS (upcoming Cloud Foundations)
+- **Developer Workflow:** VS Code, PyCharm, Git & GitHub, GitHub Codespaces, FileZilla, Google Colab, NotebookLM
+
+### Contact & Links
+- **GitHub:** [https://github.com/funnzenk](https://github.com/funnzenk)
+- **Portfolio Site:** [https://funnzenk.github.io](https://funnzenk.github.io)
+- **Email:** chadfunnell76@gmail.com
