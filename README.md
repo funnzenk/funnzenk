@@ -23,8 +23,8 @@ Cloud Computing student (Web Development — Full Stack with Java) at **Lansing 
 
 ### Certifications
 
-<!-- CREDLY_BADGES:START -->
-<!-- CREDLY_BADGES:END -->
+<!-- CREDLY-BADGES:START -->
+<!-- CREDLY-BADGES:END -->
 
 ### Contact & Links
 
