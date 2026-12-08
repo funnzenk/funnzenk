@@ -24,6 +24,13 @@ Cloud Computing student (Web Development — Full Stack with Java) at **Lansing 
 ### Certifications
 
 <!-- CREDLY-BADGES:START -->
+📚 **Knowledge & Learning Badges**
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/9fbbad5a-2803-45b8-838f-14833731c00a" title="Artificial Intelligence Fundamentals"><img src="https://images.credly.com/size/100x100/images/82b908e1-fdcd-4785-9d32-97f11ccbcf08/image.png" alt="Artificial Intelligence Fundamentals" width="100" height="100"></a>
+
+</div>
 <!-- CREDLY-BADGES:END -->
 
 ### Contact & Links
